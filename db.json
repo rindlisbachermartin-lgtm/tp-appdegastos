@@ -1,0 +1,45 @@
+{
+  "expenses": [
+    {
+      "description": "Factura de gas",
+      "amount": 47000,
+      "date": "2024-04-03",
+      "category": "Servicios",
+      "id": "C8RsQtcUu6A"
+    },
+    {
+      "description": "Supermercado",
+      "amount": 45000,
+      "date": "2026-06-05",
+      "category": "Alimentación",
+      "id": "Qtj6Nug3n3g"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Alimentación"
+    },
+    {
+      "id": "2",
+      "name": "Transporte"
+    },
+    {
+      "id": "3",
+      "name": "Servicios"
+    },
+    {
+      "id": "4",
+      "name": "Entretenimiento"
+    },
+    {
+      "id": "5",
+      "name": "Salud"
+    },
+    {
+      "id": "6",
+      "name": "Otros"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
